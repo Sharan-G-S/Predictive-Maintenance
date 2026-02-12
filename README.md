@@ -1,4 +1,4 @@
-# Predictive Maintenance System
+# Predictive Maintenance System (Visual Inspection)
 
 A comprehensive, production-grade predictive maintenance platform that leverages synthetic data generation, machine learning models, and real-time monitoring to predict equipment failures and optimize maintenance schedules for industrial machinery.
 
